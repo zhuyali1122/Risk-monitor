@@ -1,0 +1,9 @@
+# Generated / local
+*.xlsx
+*.xls
+docking_demo.json
+data.json
+data.js
+docking_data.json
+docking_data.js
+.DS_Store
